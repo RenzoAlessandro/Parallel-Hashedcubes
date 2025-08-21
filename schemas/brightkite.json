@@ -1,0 +1,27 @@
+{
+  "name": "brightkite",
+  "bytes": 14,
+  "path": "../data/brightkite-example.nds",
+  "dimensions": {
+    "categorical": {
+      "name": "day_of_week",
+      "bin": 7,
+      "offset": 8
+    },
+    "categorical": {
+      "name": "hour_of_day",
+      "bin": 24,
+      "offset": 9
+    },
+    "temporal": {
+      "name": "date",
+      "bin": 604800,
+      "offset": 10
+    },
+    "spatial": {
+      "name": "coord",
+      "bin": 32,
+      "offset": 0
+    }
+  }
+}

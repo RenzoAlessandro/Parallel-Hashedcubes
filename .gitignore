@@ -1,0 +1,6 @@
+.DS_Store
+/.vscode/
+/build/
+info/*
+data/SPLOM*
+schemas/SPLOM*
